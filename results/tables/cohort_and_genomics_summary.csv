@@ -1,0 +1,8 @@
+﻿Item,Recorded value,Interpretation
+Initial accession mapping,762 records,Accession-to-isolate mapping table
+AST metadata,736 isolates × 25 columns,2 identifiers + 13 disk-diffusion columns + 10 MIC columns
+Genome processing,736 successful; 0 failed,All 736 genome files were read by the AMRFinderPlus workflow
+AMRFinderPlus detected rows,"6,781",Total detected feature/result rows
+Isolates with zero detected features,32,No features detected within the tool/database settings; not proof of biological absence of all resistance mechanisms
+Initial genomic feature matrix,285 features,Before constant-feature filtering
+Final model feature count,277 features,After removing 8 constant columns

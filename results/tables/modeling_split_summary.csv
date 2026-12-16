@@ -1,0 +1,12 @@
+﻿Preprocessing / split,Recorded setting or result
+Initial feature columns,285
+After constant-feature removal,277
+Binary samples,667
+Train/test split,80% / 20%
+Training samples,533
+Testing samples,134
+random_state,42
+Stratification,stratify = y
+Train MDR proportion,78.80%
+Test MDR proportion,79.10%
+Train/test index overlap,0

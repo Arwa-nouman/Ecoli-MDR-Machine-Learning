@@ -1,0 +1,8 @@
+﻿Audit item,Result
+Metadata shape,736 rows × 25 columns
+Duplicate genome IDs,0 reported
+Duplicate complete rows,0 reported
+disk_CZA missing,468 (63.59%)
+disk_AMK missing,345 (46.88%)
+disk_TZP missing,71 (9.65%)
+Other disk missingness,"Generally below ~2.2%, as recorded"
