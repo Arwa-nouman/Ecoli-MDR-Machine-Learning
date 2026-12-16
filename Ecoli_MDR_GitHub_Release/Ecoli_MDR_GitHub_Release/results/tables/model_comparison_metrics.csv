@@ -1,0 +1,8 @@
+﻿Metric,Random Forest,XGBoost,Higher recorded value
+Accuracy,88.81%,91.04%,XGBoost
+Balanced accuracy,86.35%,86.46%,XGBoost (marginal)
+ROC-AUC,96.23%,94.79%,Random Forest
+MDR precision,95%,94%,Random Forest
+MDR recall,91%,94%,XGBoost
+MDR F1-score,93%,94%,XGBoost
+No MDR recall,82%,79%,Random Forest

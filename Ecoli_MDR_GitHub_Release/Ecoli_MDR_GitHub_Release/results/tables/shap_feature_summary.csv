@@ -1,0 +1,5 @@
+﻿Feature,Present in test set,Absent in test set,Mean SHAP when present,Mean SHAP when absent,Mean |SHAP|
+blaOXA-48,27,107,0.331481,-0.047703,0.104882
+blaCTX-M-15,39,95,0.165038,-0.022056,0.063670
+parC_S80I,53,81,0.080612,-0.023913,0.046339
+gyrA_S83L,63,71,0.062644,-0.025793,0.043119

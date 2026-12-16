@@ -1,0 +1,5 @@
+﻿R-only phenotype label,Number of isolates,Binary model treatment
+MDR_detected,526,Included; Target = 1
+No_MDR_detected_in_panel,141,Included; Target = 0
+Indeterminate,69,Excluded from binary classification
+Total,736,Initial phenotype-labelled cohort

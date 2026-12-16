@@ -1,0 +1,3 @@
+These seven poster-oriented figures were supplied in Ecoli_MDR_Poster_Figures.zip.
+The accompanying Poster Preparation Pack states that figures are clean poster-oriented redraws from recorded numerical outputs, not necessarily the original Colab PNG exports.
+See docs/release_notes.md and docs/methodology.md for interpretation and limitations.
